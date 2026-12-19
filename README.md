@@ -101,6 +101,12 @@
 ![badge][badge-android]
 ![badge][badge-ios]
 
+* [SignalR Klient](https://github.com/Alimmzdev/SignalR-Klient) - Kotlin Multiplatform client for ASP.NET Core SignalR.  
+![badge][badge-android]
+![badge][badge-ios]
+![badge][badge-jvm]
+![badge][badge-wasm]
+
 #### JSON-RPC
 
 * [jsonrpc-kotlin-client](https://github.com/Reedyuk/jsonrpc-kotlin-client) -JSON-RPC Kotlin Multiplatform client.  
